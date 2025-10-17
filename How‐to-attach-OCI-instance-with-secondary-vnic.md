@@ -5,7 +5,7 @@ Oracle Documentation:
 
 
 1. SSH into the Linux VM instance
-2. Download the VNIC config script
+2. Download the VNIC config script (from within the instance)
 
 > `$ curl -O https://docs.oracle.com/en-us/iaas/Content/Resources/Assets/secondary_vnic_all_configure.sh`
 
